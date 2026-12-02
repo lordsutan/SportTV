@@ -1,8 +1,8 @@
 {
-  "total_channels": 538,
-  "channels_with_logo_url": 536,
-  "logos_downloaded": 133,
-  "logo_coverage_percent": 24.8,
+  "total_channels": 519,
+  "channels_with_logo_url": 517,
+  "logos_downloaded": 129,
+  "logo_coverage_percent": 25.0,
   "groups": [
     "Auto;Outdoor;Series;Sports",
     "Auto;Outdoor;Sports",
@@ -19,5 +19,5 @@
     "Sports"
   ],
   "group_count": 13,
-  "last_updated": "2026-12-01T13:42:30.173046+00:00"
+  "last_updated": "2026-12-02T19:41:46.541732+00:00"
 }
