@@ -1,6 +1,6 @@
 {
-  "total_channels": 506,
-  "channels_with_logo_url": 504,
+  "total_channels": 507,
+  "channels_with_logo_url": 505,
   "logos_downloaded": 123,
   "logo_coverage_percent": 24.4,
   "groups": [
@@ -19,5 +19,5 @@
     "Sports"
   ],
   "group_count": 13,
-  "last_updated": "2026-12-12T13:20:02.138356+00:00"
+  "last_updated": "2026-12-13T11:13:41.417345+00:00"
 }
