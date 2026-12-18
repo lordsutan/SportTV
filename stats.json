@@ -1,8 +1,8 @@
 {
-  "total_channels": 536,
-  "channels_with_logo_url": 534,
-  "logos_downloaded": 123,
-  "logo_coverage_percent": 23.0,
+  "total_channels": 548,
+  "channels_with_logo_url": 546,
+  "logos_downloaded": 134,
+  "logo_coverage_percent": 24.5,
   "groups": [
     "Auto;Outdoor;Series;Sports",
     "Auto;Outdoor;Sports",
@@ -12,12 +12,11 @@
     "Culture;Sports",
     "Entertainment;Sports",
     "General;Sports",
-    "Kids;Sports",
     "News;Sports",
     "Outdoor;Sports",
     "Public;Sports",
     "Sports"
   ],
-  "group_count": 13,
-  "last_updated": "2026-12-17T04:17:15.620755+00:00"
+  "group_count": 12,
+  "last_updated": "2026-12-18T03:38:12.629461+00:00"
 }
